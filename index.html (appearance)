@@ -78,4 +78,4 @@ if(S.v=='prog'){const ms=Object.entries(p.m),un=ms.filter(x=>!x[1].f).length;ret
 return''}
 function draw(){$('#app').innerHTML=view();$('#side').innerHTML='<b>Saved subjects</b>'+(P.saved.map(k=>{const[a,b,l]=k.split('.');return`<a onclick="op('${k}');document.querySelector('aside').classList.remove('open')">${G[a].s[b][0]} ${l}</a>`}).join('')||'<p><small>Tap ☆ on a subject to save it here.</small></p>');if(!Z&&S.v=='b2'&&CX())plot();window.scrollTo(0,0)}
 fetch("content.json").then(r=>r.json()).then(d=>{G=d.groups;B3=d.boxes;CT=d.content;draw()}).catch(e=>{$("#app").innerHTML="<p>Could not load content.json. Check it for a missing comma or quote.</p>"});
-</script></body></html>
+</script></body></html>  
